@@ -29,7 +29,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/test-utils": "^2.6.0",
     "@vueuse/core": "^15.0.0",
-    "happy-dom": "^20.14.5",
+    "happy-dom": "^21.0.4",
     "oxfmt": "^0.72.0",
     "oxlint": "^1.94.0",
     "pinia": "^4.1.0",
